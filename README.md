@@ -19,14 +19,14 @@ moabot-policy/
 
 - GitHub: `hbb302/moabot-policy`
 - Vercel: https://moabot-policy.vercel.app
-- 가이드북(정책) 연동 버튼: https://moduidea-guidebook-policy.vercel.app
+- 가이드북(정책) 연동 버튼: https://moduidea-policy-guidebook.vercel.app
 
 ## 기술판과의 관계
 
 | 분야 | 챗봇 | 가이드북 |
 |---|---|---|
 | 기술 | https://moabot.vercel.app (콘텐츠 완성) | https://moduidea-guidebook.vercel.app (콘텐츠 완성) |
-| 정책 | **본 페이지 (준비 중)** | https://moduidea-guidebook-policy.vercel.app (준비 중) |
+| 정책 | **본 페이지 (준비 중)** | https://moduidea-policy-guidebook.vercel.app (준비 중) |
 
 ## 실제 챗봇으로 만드는 방법 (추후)
 
